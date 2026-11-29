@@ -70,3 +70,13 @@ Three encrypted PDF pathology reports were discovered and downloaded:
 > **Finding:** Authentication Bypass via SQL Injection — **Critical**
 
 ---
+
+## 6. Milestone 2 — Password Cracking and Data Review
+
+### 6.1 Hash Extraction & John the Ripper Attempt
+Password hashes were extracted from all three downloaded PDFs using `pdf2john`:
+
+```bash
+pdf2john patient_report_1.pdf > hash1.txt
+pdf2john patient_report_2.pdf > hash2.txt
+pdf2john patient_report_3.pdf > hash3.txt
